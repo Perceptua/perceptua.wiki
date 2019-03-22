@@ -1,0 +1,1 @@
+![perceptua.blue site map](static/images/site_map.png)
