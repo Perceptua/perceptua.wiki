@@ -1,1 +1,1 @@
-![perceptua.blue site map](static/images/site_map.png)
+![perceptua.blue site map](https://raw.githubusercontent.com/aherkel09/perceptua/master/static/images/site_map.png)
