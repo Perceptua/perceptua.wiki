@@ -1,1 +1,28 @@
-![perceptua.blue site map](https://raw.githubusercontent.com/aherkel09/perceptua/master/static/images/site_map.png)
+![perceptua.blue site map](/static/images/site_map.png)
+
+Perceptua employs two primary means for displaying content: **Angular JS** & **Jekyll**.
+
+Markdown displays posts for published creators. Relevant files are located in:
+
+`
+|- _data
+|    |- nav.yml
+|- _includes
+|    |- head.html
+|    |- header.html
+|- _layouts
+|    |- default.html
+|    |- post.html
+|- _posts
+|    |- YYYY-MM-DD-creator-name.md
+|- _config.yml
+`
+
+All other views & pages use Angular. See documentation for:
+
+Apps
+Controllers
+Services
+Directives
+Filters
+Views
