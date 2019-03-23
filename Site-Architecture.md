@@ -2,7 +2,7 @@
 
 Perceptua employs two primary means for displaying content: **Angular JS** & **Jekyll**.
 
-Markdown displays posts for published creators. Relevant files are located in:
+Jekyll displays posts for published creators. Relevant files are located in:
 
 ```
 |- _data
