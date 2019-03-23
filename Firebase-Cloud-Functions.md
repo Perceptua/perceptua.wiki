@@ -1,6 +1,6 @@
 Perceptua makes use of [Firebase Cloud Functions](https://firebase.google.com/docs/functions/?authuser=0) to check access codes input by users.
 
-Codes are sent via an ajax request (see directives/access.js) to the checkAccess function endpoint. The function verifies the code is correct and returns an object containing the URL of the requested content. A successful call triggers grantAccess(), and loads the featured content.
+Codes are sent via an ajax request (see directives/access.js) to the checkAccess function endpoint. The function verifies the code is correct & returns an object containing the URL of the requested content. A successful call triggers grantAccess(), & loads the featured content.
 
 ```
 const functions = require('firebase-functions');
