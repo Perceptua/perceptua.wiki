@@ -1,6 +1,6 @@
 ### MainController.js
 
-Uses the *creators* service to retrieve requested data and pass scope variables to views.
+Uses the *creators* service to retrieve requested data & pass scope variables to views.
 
 *$scope.status* - choice of 'featured', 'upcoming', or 'publlished'
 
