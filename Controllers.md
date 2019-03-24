@@ -22,4 +22,4 @@ Uses the *creators* service to retrieve requested data & pass scope variables to
 
 *$scope.media* - array of all unique media in creators array (where a medium is the value of the 'medium' key of each creator object)
 
-*$scope.surprise* - object selected at random from creators array
+*$scope.surprise* - object selected at 'random' from creators array
