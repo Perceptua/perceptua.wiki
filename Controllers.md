@@ -16,7 +16,7 @@ Uses the *creators* service to retrieve requested data & pass scope variables to
       status: 'published',
     }
   },
-  /* etc., etc... */
+  /* &c., &c... */
 ]
 ```
 
