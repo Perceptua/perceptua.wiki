@@ -24,16 +24,14 @@ Jekyll displays posts for published creators. Relevant files are located in:
 
 All other views & pages use Angular. See documentation for:
 
-Apps
+[Apps](https://github.com/aherkel09/perceptua/wiki/Apps)
 
-Controllers
+[Controllers](https://github.com/aherkel09/perceptua/wiki/Controllers)
 
-Services
+[Services](https://github.com/aherkel09/perceptua/wiki/Services)
 
-Directives
+[Directives](https://github.com/aherkel09/perceptua/wiki/Directives)
 
-Filters
-
-Views
+[Filters](https://github.com/aherkel09/perceptua/wiki/Filters)
 
 [1]: https://raw.githubusercontent.com/aherkel09/perceptua/master/static/images/site_map.png
