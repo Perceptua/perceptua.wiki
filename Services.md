@@ -1,4 +1,4 @@
-### creators.js
+### content.js
 
 *getTitle(string)* converts slug of content title (from $routeParams.title) to full title name with spaces
 
