@@ -1,6 +1,6 @@
 ### slugify.js
 
-converts full name with spaces & '.' after middle initial to a url slug (e.g. 'Jordan B. Peterson' --> jordan-b-peterson)
+converts full title with spaces & non-numeric characters to a url slug (e.g. 'Brave New World' --> 'brave-new-world')
 
 ### titlecase.js
 
