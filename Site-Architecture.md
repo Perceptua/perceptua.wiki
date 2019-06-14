@@ -19,7 +19,7 @@ Jekyll displays posts for published creators. Relevant files are located in:
 |- _posts
 |    |- YYYY-MM-DD-content-title.md
 |
-|- _config.yml
+|- _config.yml /* permalink setting captures published content urls */
 ```
 
 All other views & pages use Angular. See documentation for:
