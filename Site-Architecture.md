@@ -17,7 +17,7 @@ Jekyll displays posts for published creators. Relevant files are located in:
 |    |- post.html
 |
 |- _posts
-|    |- YYYY-MM-DD-creator-name.md
+|    |- YYYY-MM-DD-content-title.md
 |
 |- _config.yml
 ```
