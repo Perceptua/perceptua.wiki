@@ -4,7 +4,8 @@ The color scheme for Perceptua is based on the northern lights. The full color p
 
 ## Logo
 
-![Perceptua Logo](https://raw.githubusercontent.com/aherkel09/perceptua/master/static/images/perceptua-low-poly.png)
-
 The Perceptua logo is a low-poly image of the rising moon behind an iceberg. This is meant to represent the wish to dive deeper into the arts & sciences & to explore more than the surface, or the "tip of the iceberg". The logo is also meant to be suggestive of the letter "P". It was designed as a simple Google Drawing using the shape tool. The low-poly surface textures were generated with [Trianglify](https://trianglify.io).
 
+![Perceptua Logo][1]
+
+[1]: https://github.com/aherkel09/perceptua/blob/master/static/images/perceptua-low-poly.svg
