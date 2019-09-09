@@ -14,5 +14,7 @@
 
 *fetchSuggestions(field)* creates Cloud Firestore query based on user input & returns matching suggestions
 
+*autocomplete(suggestions)* create & display autocomplete elements from suggestions
+
 *showReceived()* notifies user that suggestion was received
 
