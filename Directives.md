@@ -1,4 +1,4 @@
-### access.js
+## access.js
 
 *checkAccess()* gets user input access code & sends ajax request to [Firebase Cloud Functions](https://github.com/aherkel09/perceptua/wiki/Firebase-Cloud-Functions) endpoint
 
@@ -7,3 +7,12 @@
 *failAccess(error)* notifies user of error or incorrect access code
 
 *showAccessHelp()* alters display of text with link to get access code
+
+## suggest.js
+
+*createSuggestion()* creates a new suggestion from user input & adds it to Cloud Firestore
+
+*fetchSuggestions(field)* creates Cloud Firestore query based on user input & returns matching suggestions
+
+*showReceived()* notifies user that suggestion was received
+
