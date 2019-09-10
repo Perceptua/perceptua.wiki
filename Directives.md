@@ -14,9 +14,13 @@
 
 *createSuggestion()* creates a new suggestion from user input & adds it to Cloud Firestore
 
-*fetchSuggestions(field)* creates Cloud Firestore query based on user input & returns matching suggestions
-
-*autocomplete(field, suggestions)* create & display autocomplete elements from suggestions
-
 *showReceived()* notifies user that suggestion was received
+
+*fetchSuggestions(field)* creates Cloud Firestore query based on user input & retrieves matching suggestions
+
+*autocomplete(field, suggestions)* calls element creation functions based on input field
+
+*createFormWidget(suggestions)* creates autocomplete elements for title field (clicking element fills entire form)
+
+*createFieldWidget(field, suggestions)* creates autocomplete elements for other fields (clicking element fills only specified field)
 
