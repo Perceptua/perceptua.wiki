@@ -5,3 +5,4 @@
 ## In the Works
 
 * Track suggestion frequency by title, creator & medium
+* Style autocomplete elements on suggestion page
