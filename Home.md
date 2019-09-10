@@ -1,6 +1,6 @@
 Welcome to the Perceptua Wiki. 
 
-Visit the [Site Architecture][1] page to learn more about how the site is organized.
+Visit the [Site Architecture][1] page to learn more about how the code is organized.
 
 Information about the Perceptua logo, color scheme & more can be found on the [Design][2] page.
 
