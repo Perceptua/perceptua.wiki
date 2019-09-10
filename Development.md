@@ -5,5 +5,4 @@
 
 ## In the Works
 
-* Autocomplete suggestion fields to avoid duplicate database documents
 * Track suggestion frequency by title, creator & medium
