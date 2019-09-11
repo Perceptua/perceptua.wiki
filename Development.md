@@ -5,4 +5,7 @@
 ## In the Works
 
 * Track suggestion frequency by title, creator & medium
-* Style autocomplete elements on suggestion page
+
+## Recently Improved
+* Sort published content by medium
+* Autocomplete suggestion form with Cloud Firestore data
