@@ -10,9 +10,13 @@
 
 ## suggest.js
 
-**To Do:** Increment suggestion frequency for existing titles, enable frequency tracking by field
+**To Do:** Fix form reset function, send database write commands to Cloud Function
 
-*createSuggestion()* creates a new suggestion from user input & adds it to Cloud Firestore
+*createSuggestion(field, value)* creates a new suggestion from user input & adds it to Cloud Firestore
+
+*incrementSuggestion(field, ref)* adds 1 to frequency of existing suggestions
+
+*updateRefs(field, ref)* updates scope, assigns creator & mediums references to title doc after creation
 
 *showReceived()* notifies user that suggestion was received
 
