@@ -5,6 +5,6 @@
 3. Add an \<a> tag to the nav bar in _index.html_ so that the new form appears on the landing page.
 
 ### Adding Content:
-1. Upload any media files to the _public/_ folder in Firebase Storage.
+1. Upload any media files to the _public/_ folder in Firebase Storage or to YouTube.
 2. Create an entry for the content in the _content_ dataset in Cloud Firestore.
-3. Make a new post in the __posts_ folder of this repository. Include links to the media files (click on the linked filename in Firebase Storage & copy the address).
+3. Make a new post in the __posts_ folder of this repository. Include links to the media files (for items in Firebase Storage, click on the linked filename & copy the address).
