@@ -8,6 +8,6 @@ This Wiki is a work in progress, & will be updated as Perceptua develops.
 
 ![Perceptua Logo][3]
 
-[1]: https://github.com/aherkel09/perceptua/wiki/Site-Architecture
-[2]: https://github.com/aherkel09/perceptua/wiki/Design
-[3]: https://github.com/aherkel09/perceptua/blob/master/static/images/perceptua-low-poly.svg
+[1]: https://github.com/perceptua/perceptua/wiki/Site-Architecture
+[2]: https://github.com/perceptua/perceptua/wiki/Design
+[3]: https://github.com/perceptua/perceptua/blob/master/static/images/perceptua-low-poly.svg
