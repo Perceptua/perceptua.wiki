@@ -8,7 +8,7 @@
 
 *showAccessHelp()* alters display of text with link to get access code
 
-## suggest.js
+## suggest.js (not deployed)
 
 **To Do:** Fix form reset function, send database write commands to Cloud Function
 
