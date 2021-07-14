@@ -1,6 +1,6 @@
 ### slugify.js
 
-converts full title with spaces & non-numeric characters to a url slug (e.g. 'Brave New World' --> 'brave-new-world')
+converts full title with spaces & non-alphanumeric characters to a url slug (e.g. 'Venus & Adonis' --> 'venus-and-adonis')
 
 ### capfirst.js
 
